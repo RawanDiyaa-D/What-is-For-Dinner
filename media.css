@@ -1,0 +1,59 @@
+@media screen and (min-width: 640px) {
+  .food-section__tabs {
+    gap: 0px;
+  }
+}
+
+/*  meduim screen devices  */
+
+@media screen and (min-width: 768px) {
+  .nav-actions {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+  }
+  .list-icon {
+    display: none;
+  }
+  .navbar {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .drop-list {
+    display: none;
+  }
+
+  .food-section__header-group {
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}
+/*  large screen devices  */
+
+@media screen and (min-width: 1024px) {
+  .food-section__grid {
+    grid-template-columns: 1fr 1.5fr;
+  }
+
+  .food-section__image-wrapper {
+    height: 670px;
+  }
+
+  .food-section__content {
+    height: 670px;
+  }
+
+  .food-section__nutrition-list {
+    grid-template-columns: 1fr 1fr;
+     height: 300px;
+  }
+}
+/*  extra large screen devices  */
+
+@media screen and (min-width: 1280px) {
+  .food-section__container {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
